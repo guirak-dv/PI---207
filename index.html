@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="paginafarol207.css">
+    <title>Farol 207</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+<link rel="icon" type="image/x-icon" href="./imagens/logo-jogo-farol.webp">
+</head>
+
+
+
+<body>
+    <header class="cabecalho" id="topo">
+        <div class="miolo cabecalho-interno">
+            <a class="marca" href="#topo" aria-label="Página inicial">
+                <img class="marca-imagem" src="./imagens/logo-horizontal-colorida.webp" alt="Logo da Editora">
+            </a>
+            <button class="menu-hamburger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="menu" id="menu-principal" aria-label="Principal">
+                <a href="#inicio">Início</a>
+                <a href="#historia">História</a>
+                <a href="#personagens">Personagens</a>
+                <a href="#comojogar">Como Jogar</a>
+                <a href="#pecas">Peças</a>
+                <a href="#idealizadores">Idealizadores</a>
+                <a class="menu-destaque" href="#apoie">Apoie-nos!</a>
+            </nav>
+        </div>
+    </header>
+    </header>
+
+    <main>
+        <section class="heroi" id="inicio">
+            <img class="fundo-farol" src="/imagens/farol207.webp" alt="farol">
+            <div class="luz-farol"></div>
+
+            <span class="texto-heroi">
+                <p>
+                    CONHEÇA NOSSO PROJETO!</p>
+                <p>Farol 207 é um jogo que une a experiência de jogo de tabuleiro com a imersão
+                    que só o RPG proporciona.
+                </p>
+            </span>
+        </section>
+
+        <section class="historia-texto" id="historia">
+            <img src="./imagens/fundo_mar.webp" alt="background1">
+            <div class="moldura-historia">
+                <img src="./imagens/fundo_textos.webp" alt="Moldura">
+                <a href="#historia" class="link">HISTÓRIA</a>
+                <span>
+                    <p>
+                        Os piratas da tripulação Leviatã sofreram um trágico naufrágio enquanto navegavam na costa
+                        brasileira em uma tenebrosa tempestade, e atravessaram o véu da realidade indo parar na ilha
+                        deserta da entidade do Farol.</p>
+                </span>
+                <span>
+                    <p>Seduzidos, os náufragos adentram no farol convencidos de que sua única rota de fuga é chegar ao
+                        topo e acendê-lo. Você precisa sobreviver à subida até o topo repleta de percalços: Cuidado onde
+                        pisa, o que toca e ouve, junte-se aos seus amigos para vencer os monstros e, cuidado, seus
+                        aliados nem sempre estarão do seu lado.
+                    </p>
+                </span>
+            </div>
+
+            <div class="personagens-textos" id="personagens">
+                <a href="#personagens" class="link" aria-label="Sobre os personagens">Personagens</a>
+                <div class="carrosel">
+                    <input type="radio" name="personagens" id="slide1" checked>
+                    <input type="radio" name="personagens" id="slide2">
+                    <input type="radio" name="personagens" id="slide3">
+                    <input type="radio" name="personagens" id="slide4">
+                    <input type="radio" name="personagens" id="slide5">
+                    <input type="radio" name="personagens" id="slide6">
+
+                    <div class="slides">
+                        <article class="slide">
+                            <img src="./imagens/patoel.webp" alt="Patoel">
+                        </article>
+
+                        <article class="slide">
+                            <img src="./imagens/crustana.webp" alt="Crustana">       
+                        </article>
+
+                        <article class="slide">
+                            <img src="./imagens/croc.webp" alt="Cocodrilo">
+                        </article>
+
+                        <article class="slide">
+                            <img src="./imagens/piragon.webp" alt="Piragon">
+                        </article>
+
+                        <article class="slide">
+                            <img src="./imagens/khara.webp" alt="Khara">
+                        </article>
+
+                        <article class="slide">
+                            <img src="./imagens/harpina.webp" alt="Harpina">
+                        </article>
+                    </div>
+
+                    <button class="seta seta-esquerda" type="button" aria-label="Imagem anterior" data-direcao="-1">&#10094;</button>
+                    <button class="seta seta-direita" type="button" aria-label="Próxima imagem" data-direcao="1">&#10095;</button>
+
+                    <div class="botoes">
+                        <label for="slide1"></label>
+                        <label for="slide2"></label>
+                        <label for="slide3"></label>
+                        <label for="slide4"></label>
+                        <label for="slide5"></label>
+                        <label for="slide6"></label>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="saibamais">
+            <img src="./imagens/farol207.webp" alt="background_farol_mexe">
+            <span>SAIBA MAIS SOBRE O JOGO</span>
+        </section>
+
+
+        <section class="sobre-texto" id="comojogar">
+            <img src="./imagens/mar-e-areia.webp" alt="background2">
+            <div class="moldura-jogar">
+                <img src="./imagens/fundo_textos.webp" alt="moldura">
+                <a class="link" href="#comojogar">COMO JOGAR</a>
+                <span>
+                    <p> Você precisa de 2 a 6 amigos para jogar</p>
+                    <p>30 minutos disponíveis para se divertir</p>
+                    <p>1 lugar para se reunir com seus amigos</p>
+                    <p>E disposição para fugir do sobre-natural, sobreviver a traídores e derrotar os monstros no meio o caminho.</p>
+                </span>
+            </div>
+
+            <div class="pecas" id="pecas">
+                <a href="#pecas" class="pecas-texto">Peças</a>
+                <div class="carrosel">
+                    <input type="radio" name="pecas" id="slide7" checked>
+                    <input type="radio" name="pecas" id="slide8">
+                    <input type="radio" name="pecas" id="slide9">
+                    <input type="radio" name="pecas" id="slide10">
+                    <input type="radio" name="pecas" id="slide11">
+                    <input type="radio" name="pecas" id="slide12">
+                    <input type="radio" name="pecas" id="slide13">
+                    <input type="radio" name="pecas" id="slide14">
+
+                    <div class="slides">
+                        <article class="slide">
+                            <img src="./imagens/tabuleiros.webp" alt="Tabuleiros">
+                            <div class="texto">Tabuleiros</div>
+                        </article>
+
+                        <article class="slide">
+                            <img src="./imagens/fichas.webp" alt="Fichas">
+                            <div class="texto">Fichas</div>
+                        </article>
+
+                        <article class="slide">
+                            <img src="./imagens/baralho-cartas-acaso.webp" alt="Cartas do Acaso">
+                            <div class="texto">Cartas do Acaso</div>
+                        </article>
+
+                        <article class="slide">
+                            <img src="./imagens/dado-azul-3-lados.webp" alt="Dados">
+                            <div class="texto">Dado azul de 4 lados</div>
+                        </article>
+
+                        <article class="slide">
+                            <img src="./imagens/dado-vermelho-6-lados.webp" alt="Dados">
+                            <div class="texto">Dado vermelho de 6 lados</div>
+                        </article>
+
+
+                        <article class="slide">
+                            <img src="/imagens/peoes-coloridos.webp" alt="Peões">
+                            <div class="texto">Peões</div>
+                        </article>
+                
+                    <article class="slide">
+                        <img src="/imagens/pecas-laranja-sanidade.webp" alt="pecaslaranjas">
+                        <div class="texto">Laranjas - Sanidade</div>
+                    </article>
+                
+
+                <article class="slide">
+                    <img src="/imagens/pecas-vermelho-vida.webp" alt="pecasvermelhas">
+                    <div class="texto">Vermelhas - Vida</div>
+                </article>
+            </div>
+
+            <button class="seta seta-esquerda" type="button" aria-label="Peça anterior" data-direcao="-1">&#10094;</button>
+            <button class="seta seta-direita" type="button" aria-label="Próxima peça" data-direcao="1">&#10095;</button>
+
+            <div class="botoes">
+                <label for="slide7"></label>
+                <label for="slide8"></label>
+                <label for="slide9"></label>
+                <label for="slide10"></label>
+                <label for="slide11"></label>
+                <label for="slide12"></label>
+                <label for="slide13"></label>
+                <label for="slide14"></label>
+            </div>
+            </div>
+            </div>
+        </section>
+
+
+
+        <section class="idealizadores" id="idealizadores">
+            <img src="./imagens/fundo_idealizado2.jpg" alt="background3">
+            <a href="#idealizadores" class="idealizadores-texto">Idealizadores</a>
+
+            <div class="autor-1">
+                <img src="./imagens/taissa.webp" alt="taissa">
+                <span>@Tai_Leoelho</span>
+            </div>
+
+            <div class="autor-2">
+                <img src="./imagens/mila.webp" alt="mila">
+                <span>@mih_llah</span>
+            </div>
+
+            <div class="autor-3">
+                <img src="./imagens/vitoria.webp" alt="vitoria">
+                <span>@vi_zanonii</span>
+            </div>
+
+            <div class="autor-4">
+                <img src="./imagens/daniel.webp" alt="daniel">
+                <span>@killdan.ttt</span>
+            </div>
+
+            <div class="autor-5">
+                <img src="./imagens/rafel.webp" alt="rafa">
+                <span>@fael.alv</span>
+            </div>
+
+            <div class="autor-6">
+                <img src="./imagens/marco.webp" alt="marco">
+                <span>@mar00oliveira</span>
+            </div>
+
+            <div class="autor-7">
+                <img src="./imagens/liebe.webp" alt="liebe">
+                <span>@Liebe</span>
+            </div>
+        </section>
+
+        <section class="catarse" id="apoie">
+            <img src="./imagens/farol207.webp" alt="background4">
+            <div class="luz-apoie" aria-hidden="true"></div>
+            <div class="texto-apoie">
+                <a href="#apoie" class="apoie-nos">Apoie-nos!</a>
+
+                <span>
+                    <h3>
+                        <p> Gostou da ideia?</p>
+                    </h3>
+                </span>
+
+                <span>
+                    <p>Que tal fazer parte dessa história?</p>
+                </span>
+
+                <span>
+                    <p><strong>Você pode nos ajudar</strong></p>
+                </span>
+
+                <span class="dinheiro">
+                    <p>a partir de</p>
+                </span>
+                <span class="dinheiro20">
+                    <p><strong>R$ 20</strong></p>
+                </span>
+
+            </div>
+            <div class="botao-catarse">
+                <a href="https://www.catarse.com.br/" class="botao"> Acesse o Catarse AQUI<br> e descubra como!</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="rodape" id="sobre">
+        <strong>FAROL 207</strong>
+        <span>
+            <p>Taíssa Domingues Massari e Felippe Guirado</p>
+        </span>
+        <span>
+            <p> &copy; Todos os direitos reservados &reg; </p>
+        </span>
+    </footer>
+
+
+</body>
+
+</html>
